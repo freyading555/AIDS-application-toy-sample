@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/36579598/README.1.md)
 # Coding samples
 
 This repository collects Stata coding samples from research and coursework. Each project sits in its own folder with a do-file and, where possible, its data. The first column below links to the folder.
