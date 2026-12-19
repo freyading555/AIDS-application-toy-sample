@@ -4,8 +4,8 @@ This repository collects Stata coding samples from research and coursework. Each
 
 | Project | What it shows | Tools | Data |
 |---|---|---|---|
-| [Migration to Special Economic Zones (SEZs) in China](sez_migration/) · [notes](#project-1-migration-to-special-economic-zones-sezs-in-china) | Large-scale data management, grouping logic, manual checks of risky cases | Stata | survey data protected, not included |
-| [Cereal demand with the Almost Ideal Demand System](aids_cereal_demand/) · [notes](#project-2-cereal-demand-with-the-almost-ideal-demand-system-aids) | Structural demand estimation, IV / GMM, iterative estimation, elasticities | Stata | included (`products.csv`) |
+| [Migration to Special Economic Zones (SEZs) in China](sez_migration/) | Large-scale data management, grouping logic, manual checks of risky cases | Stata | survey data protected, not included |
+| [Cereal demand with the Almost Ideal Demand System](aids_cereal_demand/)  | Structural demand estimation, IV / GMM, iterative estimation, elasticities | Stata | included (`products.csv`) |
 
 Suggested layout:
 
